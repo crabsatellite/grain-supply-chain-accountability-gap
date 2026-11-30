@@ -1,14 +1,7 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=25mm]{geometry}
-\usepackage{fontspec,xeCJK}
+\usepackage{fontspec}
 \setmainfont{TeX Gyre Termes}
-\IfFontExistsTF{SimSun}{
-  \setCJKmainfont[BoldFont=SimHei,ItalicFont=KaiTi]{SimSun}
-  \setCJKmonofont{SimSun}
-}{
-  \setCJKmainfont[BoldFont=FandolSong-Bold,ItalicFont=FandolKai-Regular]{FandolSong-Regular}
-  \setCJKmonofont{FandolFang-Regular}
-}
 \usepackage{microtype,amsmath,amssymb,textcomp,booktabs,longtable,array}
 \usepackage[numbers,sort&compress]{natbib}
 \usepackage{xurl}
@@ -28,7 +21,7 @@
 
 \title{Who Proves What When AI Decides?\\[5pt]\large The Accountability Gap in Global Grain Supply Chain Decisions}
 
-\author{Lin Li (李林)\\\small li.lin.academic@gmail.com\and Alex Chengyu Li (李成宇)\\\small cl7076@nyu.edu\and Michael Jiaqi Lai\\\small michaellai7621@gmail.com}
+\author{Lin Li\\\small li.lin.academic@gmail.com\and Alex Chengyu Li\\\small cl7076@nyu.edu\and Michael Jiaqi Lai\\\small michaellai7621@gmail.com}
 
 \date{March 2026}
 
@@ -37,7 +30,7 @@
 
 \maketitle\thispagestyle{plain}
 
-\begin{center}\small Research cutoff: February 2026. First public manuscript: March 2026. This edition retains that research timeline; editorial revision: 29 October 2026.\end{center}
+\begin{center}\small Research cutoff: February 2026. First public manuscript: March 2026. This edition retains that research timeline; editorial revision: 30 November 2026.\end{center}
 
 \begin{abstract}
 
@@ -45,7 +38,7 @@ AI-assisted procurement, counterparty selection, pricing, and logistics raise a 
 
 \end{abstract}
 
-\noindent\small\textbf{Author disclosure.} Lin Li is employed by Archer Daniels Midland Company (ADM), and Alex Chengyu Li is employed by Accenture as an AI architect; both employment relationships are disclosed here for transparency, and Michael Jiaqi Lai contributes as an independent researcher. All authors write in their personal capacities; the views expressed do not represent ADM or Accenture. Company descriptions draw on publicly available sources.\normalsize
+\noindent\small\textbf{Author disclosure.} Lin Li is employed by Archer Daniels Midland Company (ADM), and Alex Chengyu Li is employed by Accenture; both employment relationships are disclosed here for transparency, and Michael Jiaqi Lai contributes as an independent researcher. All authors write in their personal capacities; the views expressed do not represent ADM or Accenture. Company descriptions draw on publicly available sources.\normalsize
 
 \par\noindent\textbf{Keywords:} AI accountability; supply chain governance; grain trade; algorithmic decision-making; regulatory gap; human-in-the-loop; decision provenance
 
@@ -105,7 +98,7 @@ The dominant accountability paradigm in agricultural supply chains is \emph{prod
 
 The procurement decision introduces a second object of inquiry. A record of the soybean's movement from an exporting country's growing region to an importing country's port may leave unanswered how an opportunity was identified, which recommendation reached the trader, what compliance screening occurred, and who authorized execution. The distinction is between the provenance of the product and the provenance of the decision that directed its acquisition.
 
-\begin{quote}Definition 1 (Product Provenance) The traceable record of a physical commodity’s origin, transformation, transport, and quality attributes through a supply chain.\end{quote}
+\begin{quote}Definition 1 (Product Provenance) The traceable record of a physical commodity's origin, transformation, transport, and quality attributes through a supply chain.\end{quote}
 
 \begin{quote}Definition 2 (Decision Provenance) The traceable record of the computational, informational, and documented human-review processes by which a supply chain decision (including AI recommendation, compliance screening, and execution authorization) was made.\end{quote}
 
@@ -131,13 +124,13 @@ The relevant expertise is distributed across communities with different principa
 
 \par\medskip\noindent\textbf{Figure 1: Three research streams contributing to the grain-trade decision-provenance problem.}
 
-\subsection{The “Nominal HITL” Problem}\label{part:40}
+\subsection{The ``Nominal HITL'' Problem}\label{part:40}
 
 Human-in-the-loop (HITL) oversight is a recurring element of AI governance. \authorityclaim{EU-HUMAN}{The EU AI Act establishes human oversight as a mandatory requirement for high-risk AI systems \cite{ref22}}. \authorityclaim{NIST-HUMAN}{The NIST AI Risk Management Framework includes processes for defining and assessing human oversight \cite{ref25}}. This paper asks how the exercise of that oversight becomes visible in a transaction record.
 
 Research on human use of advice shows why the conditions of review matter. In three public-sector experiments, Alon-Barkat and Busuioc found no greater adherence to algorithmic advice than to equivalent human-expert advice. Selective adherence to advice aligned with group stereotypes appeared in their second study but not their third, which involved civil servants \cite{ref50}. For grain procurement, the empirical question is how review time, available information, and organizational incentives shape the use of recommendations.
 
-\textbf{The Nominal HITL Problem:} The gap between the formal designation of human oversight and the operational reality of human approval. The human is nominally in the loop: a human being does press a button, does enter a confirmation. But the substantive conditions for genuine human oversight (independent analysis, access to counterfactual scenarios, sufficient time for deliberation, capacity to challenge the AI’s recommendation on its merits) may be absent or severely attenuated.
+\textbf{The Nominal HITL Problem:} The gap between the formal designation of human oversight and the operational reality of human approval. The human is nominally in the loop: a human being does press a button, does enter a confirmation. But the substantive conditions for genuine human oversight (independent analysis, access to counterfactual scenarios, sufficient time for deliberation, capacity to challenge the AI's recommendation on its merits) may be absent or severely attenuated.
 
 The grain-trade question is how substantive oversight can be recognized from the transaction record. Relevant evidence includes the information made available, the opportunity to challenge the recommendation, the review actually performed, and the authority exercised. The time taken to approve a recommendation is one contextual fact to assess together with the other conditions of review.
 
@@ -149,7 +142,7 @@ The four layers can reinforce one another. Clearer concepts can guide recording 
 
 \subsection{Anticipated Objections}\label{part:48}
 
-Four principal objections may be raised against the characterization of a “structural accountability void.”
+Four principal objections may be raised against the characterization of a ``structural accountability void.''
 
 \textbf{Existing law may be adequate.} Contract, tort, fiduciary, competition, and market-conduct duties provide routes for assessing enterprise conduct. \authorityclaim{CFTC-EXISTING}{The CFTC's December 2024 advisory expressly connects AI use to existing obligations \cite{ref29}}. This objection sharpens the paper's focus: accountability also requires an account of what occurred and a forum able to assess it \cite{ref49}. The key issue is the evidentiary connection between an applicable duty, a particular decision, and the actors responsible for it.
 
@@ -317,11 +310,11 @@ For example, too little or too much authority may give rise to such problems. Th
 
 \noindent\textbf{Spot purchases outside algorithmic-trading rules}\par
 
-In the financial markets, Article 17 of MiFID II and RTS 6 require investment firms carrying out algorithmic trading to have clear lines of accountability in respect of the development, deployment and updating of their algorithms and to test them prior to deployment or any significant update (RTS 6, Articles 1(a) and 5) \cite{ref70,ref71}. This applies to trading in financial instruments, which would include many commodity derivatives. Article 1(5) also applies Article 17(1) to (6) to members and participants of regulated markets and MTFs that are exempt from authorization under points (a), (e), (i) or (j) of Article 2(1), including the ancillary-activity exemption in point (j) that many commodity traders use \cite{ref70}. The definition of algorithmic trading also matters. Under Article 4(1)(39), it covers trading in which a computer algorithm automatically determines the parameters of orders ``with limited or no human intervention'' \cite{ref70}. If the system only recommends a trade and a trader reviews and places the order, even a futures order may fall outside Article 17. A human approval step can thus take an order outside these rules, whether or not that approval was more than nominal (Section~\ref{part:40}). The simple spot purchase of physical grain would not be covered by these rules, as it is not a transaction in a financial instrument, even if the firm is using AI to determine whether to buy.
+In the financial markets, Article 17 of MiFID II and RTS 6 require investment firms carrying out algorithmic trading to have clear lines of accountability in respect of the development, deployment and updating of their algorithms and to test them prior to deployment or any substantial update (RTS 6, Articles 1(a) and 5) \cite{ref70,ref71}. This applies to trading in financial instruments, which would include many commodity derivatives. Article 1(5) also applies Article 17(1) to (6) to members and participants of regulated markets and MTFs that are exempt from authorization under points (a), (e), (i) or (j) of Article 2(1), including the ancillary-activity exemption in point (j) that many commodity traders use \cite{ref70}. The definition of algorithmic trading also matters. Under Article 4(1)(39), it covers trading in which a computer algorithm automatically determines the parameters of orders ``with limited or no human intervention'' \cite{ref70}. If the system only recommends a trade and a trader reviews and places the order, even a futures order may fall outside Article 17. A human approval step can thus take an order outside these rules, whether or not that approval was more than nominal (Section~\ref{part:40}). The simple spot purchase of physical grain would not be covered by these rules, as it is not a transaction in a financial instrument, even if the firm is using AI to determine whether to buy.
 
 In the United States, the CFTC rules discussed here do not specify how the objectives and risk limits of an AI trading system must be set. In 2024, staff at the Commodity Futures Trading Commission (CFTC) reminded regulated firms that their existing obligations continue to apply when they use AI \cite{ref29}. On that basis, firms need to focus their supervision on the business activities for which they are registered with the CFTC, and this includes how employees configure and use trading systems in those activities \cite{ref72}. For firms that deal in financial derivatives such as swaps, the rules also require senior management to review and approve the firm's risk tolerance limits each quarter, and the board to do so each year \cite{ref73}. Unlike the anti-fraud and anti-manipulation authority over spot sales discussed in Section~\ref{part:62}, whether these supervisory and risk-limit rules apply to a physical grain purchase depends mainly on whether the firm is registered with the CFTC and whether the transaction is related to its regulated business.
 
-This leaves a gap in how the rules assign responsibility for AI-assisted grain purchases. Consider a firm that uses the same price forecast to decide whether to buy wheat for immediate delivery and whether to place a wheat futures order. Under EU rules, if the firm is an investment firm or a member of a trading venue covered by Article 1(5), and its system determines the terms of the futures order with limited or no human intervention, it must assign responsibility for the algorithm and test it before deployment or a significant update. The physical purchase falls outside those particular requirements. In the United States, the supervisory question is whether the purchase forms part of the firm's CFTC-regulated business.
+This leaves a gap in how the rules assign responsibility for AI-assisted grain purchases. Consider a firm that uses the same price forecast to decide whether to buy wheat for immediate delivery and whether to place a wheat futures order. Under EU rules, if the firm is an investment firm or a member of a trading venue covered by Article 1(5), and its system determines the terms of the futures order with limited or no human intervention, it must assign responsibility for the algorithm and test it before deployment or a substantial update. The physical purchase falls outside those particular requirements. In the United States, the supervisory question is whether the purchase forms part of the firm's CFTC-regulated business.
 
 The practical consequence becomes clear if the forecast is wrong. A decision to buy less wheat could affect how much a grower sells, yet the financial-market rules discussed here may impose no specific duty on the buyer to test the model for that purchasing decision or assign someone to review its use. The gap therefore concerns a specific question of accountability in the physical grain market.
 
@@ -348,7 +341,7 @@ National grain reserves & Food-security and enterprise-governance arrangements &
 
 \noindent\textbf{Procurement objectives and risk limits}\par
 
-For high-risk AI systems, the EU AI Act requires design choices to be documented. The provider of such a system must set out in its technical documentation ``the key design choices including the rationale and assumptions made'' and ``what the system is designed to optimize for'' (Article 11(1) and Annex IV, point 2(b)), and must have procedures in place for managing modifications (Article 17(1)(a)) \cite{ref22}. A grain procurement system will usually fall outside that category, because commodity purchasing is not listed as a standalone Annex III use (Section~\ref{part:57}). Even where such duties apply, hidden assumptions in data processing and changes in model behavior after deployment without a proper auditable record may still impose systemic risks. A system may convert a missing observation into a numerical default. A reviewer who sees only the final output may mistake an inferred value for an observed fact.
+For high-risk AI systems, the EU AI Act requires design choices to be documented. The provider of such a system must set out in its technical documentation ``the key design choices including the rationale and assumptions made'' and ``what the system is designed to optimise for'' (Article 11(1) and Annex IV, point 2(b)), and must have procedures in place for managing modifications (Article 17(1)(a)) \cite{ref22}. A grain procurement system will usually fall outside that category, because commodity purchasing is not listed as a standalone Annex III use (Section~\ref{part:57}). Even where such duties apply, hidden assumptions in data processing and changes in model behavior after deployment without a proper auditable record may still impose systemic risks. A system may convert a missing observation into a numerical default. A reviewer who sees only the final output may mistake an inferred value for an observed fact.
 
 In Knight Capital's case, a software update did not cover all servers, which caused the old code to unexpectedly generate erroneous orders and the firm to build up long and short positions worth several billion dollars. The firm lost more than \$460 million and was later fined \$12 million by the SEC for failures in its trading controls \cite{ref74}. The case illustrates the importance of knowing which software version processed a particular order.
 
@@ -472,11 +465,11 @@ This paper makes three principal contributions:
 
 \textbf{RQ1:} What minimum decision record connects AI inputs and outputs to review and authorization, while satisfying the integrity and evidentiary requirements of the relevant forums?
 
-\textbf{RQ2:} How should legal systems distinguish between “algorithmic herding” and “collusion” in commodity markets where AI systems process similar data?
+\textbf{RQ2:} How should legal systems distinguish between ``algorithmic herding'' and ``collusion'' in commodity markets where AI systems process similar data?
 
-\textbf{RQ3:} What standard of human-in-the-loop oversight should be required for AI-assisted commodity trading, and how should “nominal” vs. “substantive” oversight be measured?
+\textbf{RQ3:} What standard of human-in-the-loop oversight should be required for AI-assisted commodity trading, and how should ``nominal'' vs. ``substantive'' oversight be measured?
 
-\textbf{RQ4:} Under what conditions should AI model parameters be classified as “data export” under data sovereignty regimes?
+\textbf{RQ4:} Under what conditions should AI model parameters be classified as ``data export'' under data sovereignty regimes?
 
 \textbf{RQ5:} How should cross-border jurisdiction be determined for AI decisions generated in one country, based on data from multiple countries, affecting markets in yet other countries?
 
@@ -484,7 +477,7 @@ This paper makes three principal contributions:
 
 \textbf{RQ7:} How can cryptographic provenance protocols preserve competitive confidentiality while enabling regulatory verification?
 
-These questions intersect with a broader global conversation about AI ethics and governance \cite{ref55}, and with emerging frameworks for understanding AI systems as behavioural agents requiring empirical study \cite{ref54}. The commodity supply chain context adds specificity and urgency to these otherwise general concerns.
+These questions intersect with a broader global conversation about AI ethics and governance \cite{ref55}, and with emerging frameworks for understanding AI systems as behavioral agents requiring empirical study \cite{ref54}. The commodity supply chain context adds specificity and urgency to these otherwise general concerns.
 
 \subsection{Closing Remarks}\label{part:158}
 

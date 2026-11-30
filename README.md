@@ -6,7 +6,7 @@ When an AI system recommends a grain purchase and a trader approves it, can the 
 
 [Read the paper](Who-Proves-What-When-AI-Decides.pdf)
 
-Research cutoff: February 2026. First public version: March 2026. This repository holds the 29 October 2026 editorial revision, updated on 30 November 2026 to include Section 5 grain-procurement analysis and add Michael Jiaqi Lai as co-author. The PDF is built from `agri-accountability.tex` and `references.bib` with XeLaTeX and BibTeX.
+Research cutoff: February 2026. First public version: March 2026. This repository holds the 30 November 2026 editorial revision, adding Section 5 grain-procurement analysis and Michael Jiaqi Lai as co-author. The PDF is built from `agri-accountability.tex` and `references.bib` with XeLaTeX and BibTeX.
 
 ## Citation
 
