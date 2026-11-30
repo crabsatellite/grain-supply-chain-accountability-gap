@@ -7,6 +7,8 @@ authors:
     given-names: Lin
   - family-names: Li
     given-names: Alex Chengyu
+  - family-names: Lai
+    given-names: Michael Jiaqi
 identifiers:
   - type: doi
     value: 10.2139/ssrn.6390279
@@ -22,6 +24,8 @@ preferred-citation:
       given-names: Lin
     - family-names: Li
       given-names: Alex Chengyu
+    - family-names: Lai
+      given-names: Michael Jiaqi
   year: 2026
   doi: 10.2139/ssrn.6390279
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6390279
